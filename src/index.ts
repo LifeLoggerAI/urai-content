@@ -43,3 +43,4 @@ export * from './integrations/registry.js';
 export * from './localization/coverage.js';
 
 export * from './privacy/deletionLifecycle.js';
+export * from './editorial/livingCovenant.js';
